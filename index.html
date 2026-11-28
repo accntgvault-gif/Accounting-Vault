@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Accounting Vault - Learn, grow, and build your future.">
+  <title>Accounting Vault | School Portal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Accounting Vault home">
+      <span class="brand-mark">AV</span>
+      <span>Accounting <b>Vault</b><small>LEARN · GROW · ACHIEVE</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="mainNav">
+      <a href="#home">Home</a><a href="#about">About</a><a href="#programs">Programs</a>
+      <a href="#library">Study Library</a><a href="#submit">Submit Material</a><a href="#announcements">News</a><a href="#contact">Contact</a>
+      <button class="nav-login" id="openAuth">Sign in</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR FUTURE STARTS HERE</span>
+        <h1>Build knowledge.<br><em>Balance your future.</em></h1>
+        <p>Welcome to Accounting Vault — a learning community focused on practical knowledge, academic growth, and the confidence to succeed.</p>
+        <div class="hero-actions"><a class="button primary" href="#programs">Explore programs <span>↗</span></a><button class="button secondary" id="heroRegister">Join our community</button></div>
+        <div class="hero-note"><span class="status-dot"></span> A place to learn, connect, and grow</div>
+      </div>
+      <div class="hero-art" aria-label="Abstract academic illustration">
+        <div class="art-card card-back"></div><div class="art-card card-front">
+          <div class="art-top"><span>ACCOUNTING VAULT</span><span>✳</span></div>
+          <div class="art-lines"><i></i><i></i><i></i></div>
+          <div class="art-seal">AV</div>
+          <div class="art-bottom"><span>KNOWLEDGE IS<br>YOUR GREATEST ASSET.</span><b>01 / 04</b></div>
+        </div>
+        <div class="floating-tag">✦ &nbsp; LEARN WITH PURPOSE</div>
+      </div>
+    </section>
+
+    <section class="ticker"><span>LEARN WITH PURPOSE</span><b>✳</b><span>THINK WITH CLARITY</span><b>✳</b><span>GROW WITH CONFIDENCE</span><b>✳</b><span>MAKE AN IMPACT</span></section>
+
+    <section class="section about-section" id="about">
+      <div class="section-kicker">01 / WHO WE ARE</div>
+      <div class="about-grid">
+        <h2>Education that<br>opens <em>possibilities.</em></h2>
+        <div><p class="lead">At Accounting Vault, we believe every learner deserves a supportive space to discover their strengths and prepare for what comes next.</p><p>Our goal is to make learning clear, accessible, and meaningful. Explore resources, stay informed, and connect with a community that values curiosity and progress.</p><a class="text-link" href="#contact">Get to know us <span>↗</span></a></div>
+      </div>
+      <div class="values">
+        <article><span>01</span><h3>Learn</h3><p>Build strong foundations through focused, practical learning.</p></article>
+        <article><span>02</span><h3>Connect</h3><p>Share ideas and grow through a welcoming learning community.</p></article>
+        <article><span>03</span><h3>Achieve</h3><p>Turn consistent effort into confidence and future opportunities.</p></article>
+      </div>
+    </section>
+
+    <section class="section programs-section" id="programs">
+      <div class="section-kicker">02 / EXPLORE & DISCOVER</div>
+      <div class="section-heading"><div><h2>Find your next<br><em>learning path.</em></h2></div><p>Search the learning areas below to find a place to begin.</p></div>
+      <div class="search-wrap"><span>⌕</span><input id="programSearch" type="search" placeholder="Search learning areas..." aria-label="Search learning areas"><kbd>SEARCH</kbd></div>
+      <div class="program-grid" id="programGrid">
+        <article class="program-card" data-search="accounting bookkeeping financial statements"><div class="program-icon">▤</div><span>LEARNING AREA 01</span><h3>Accounting Fundamentals</h3><p>Explore bookkeeping, financial statements, and the language of business.</p><a href="#contact">Learn more ↗</a></article>
+        <article class="program-card" data-search="business management entrepreneurship"><div class="program-icon">↗</div><span>LEARNING AREA 02</span><h3>Business & Management</h3><p>Understand how organizations work and how ideas become opportunities.</p><a href="#contact">Learn more ↗</a></article>
+        <article class="program-card" data-search="technology digital skills computer"><div class="program-icon">⌘</div><span>LEARNING AREA 03</span><h3>Digital Skills</h3><p>Develop useful technology skills for modern study and work.</p><a href="#contact">Learn more ↗</a></article>
+        <article class="program-card" data-search="personal finance budgeting money"><div class="program-icon">₱</div><span>LEARNING AREA 04</span><h3>Personal Finance</h3><p>Build confidence with budgeting, saving, and everyday money decisions.</p><a href="#contact">Learn more ↗</a></article>
+      </div>
+      <p class="no-results" id="noResults" hidden>No learning areas match your search. Try another keyword.</p>
+    </section>
+
+
+    <section class="section library-section" id="library">
+      <div class="section-kicker">03 / STUDENT RESOURCE LIBRARY</div>
+      <div class="section-heading"><div><h2>Study smarter,<br><em>together.</em></h2></div><p>Browse resources reviewed and approved by the Accounting Vault administrators.</p></div>
+      <div class="library-tools">
+        <div class="search-wrap"><span>⌕</span><input id="librarySearch" type="search" placeholder="Search materials..." aria-label="Search study materials"><kbd>SEARCH</kbd></div>
+        <select id="subjectFilter" aria-label="Filter by subject"><option value="">All subjects</option></select>
+      </div>
+      <div class="resource-grid" id="resourceGrid">
+        <div class="library-empty">Approved study materials will appear here after an administrator reviews and publishes them.</div>
+      </div>
+      <p class="library-note">Only resources approved by the Accounting Vault team are shown here. Access to linked files follows the sharing permissions set in Google Drive. <a id="libraryDriveFolderLink" class="text-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Open student Drive folder ↗</a></p>
+    </section>
+
+    <section class="section submit-section" id="submit">
+      <div class="section-kicker">04 / CONTRIBUTE A RESOURCE</div>
+      <div class="submit-grid">
+        <div><h2>Have notes to<br><em>share with others?</em></h2>
+          <p>Submit your own study guide, reviewer, notes, or learning resource for administrator checking. Approved materials may be added to the student library.</p>
+          <div class="review-steps"><div><b>01</b><span><strong>Submit</strong><small>Share the Google Drive link and details.</small></span></div><div><b>02</b><span><strong>Admin review</strong><small>Our team checks quality, permissions, and copyright concerns.</small></span></div><div><b>03</b><span><strong>Publish</strong><small>Approved resources are organized by subject.</small></span></div></div>
+        </div>
+        <form id="submissionForm" class="contact-form submission-form">
+          <div class="submission-login-note" id="submissionLoginNote">Sign in with a student account to submit a resource. <button type="button" class="inline-link" id="submissionSignIn">Sign in</button></div>
+          <a id="submissionDriveFolderLink" class="drive-folder-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Open the designated Google Drive submission folder ↗</a>
+          <label>Material title<input name="title" required placeholder="e.g. Financial Accounting Reviewer"></label>
+          <label>Subject<select name="subject" id="submissionSubject" required><option value="">Choose a subject</option><option>Accounting</option><option>Business Mathematics</option><option>Economics</option><option>Business Management</option><option>Information Technology</option><option>Other</option></select></label>
+          <label>Short description<textarea name="description" rows="3" required placeholder="What does this material cover?"></textarea></label>
+          <label>Google Drive share link<input name="driveUrl" type="url" required placeholder="https://drive.google.com/..."></label>
+          <label class="check-label"><input type="checkbox" name="rights" required><span>I confirm I have the right to share this material, and it does not knowingly infringe copyright. I understand that admins will review it before publication.</span></label>
+          <button class="button primary" type="submit">Send for admin review <span>↗</span></button>
+          <p class="form-feedback" id="submissionFeedback" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="announcement-section" id="announcements">
+      <div class="section announcement-inner">
+        <div><div class="section-kicker light">03 / CAMPUS UPDATES</div><h2>What's happening<br><em>at the Vault.</em></h2><p>Keep up with the latest news, reminders, and community updates.</p></div>
+        <div class="announcement-list" id="announcementList">
+          <article><span>WELCOME</span><h3>Welcome to Accounting Vault</h3><p>Explore our learning areas and discover resources to support your journey.</p><small>COMMUNITY UPDATE</small></article>
+          <article><span>STUDENT LIFE</span><h3>Make learning a daily habit</h3><p>Set a goal, stay curious, and celebrate every step forward.</p><small>LEARNING REMINDER</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="section-kicker">04 / LET'S CONNECT</div>
+      <div class="contact-grid"><div><h2>Have a question?<br><em>We're listening.</em></h2><p>Send us a message and our team will get back to you.</p><div class="contact-detail"><span>✉</span><div><small>EMAIL</small><b>accntgvault@gmail.com</b></div></div><div class="contact-detail"><span>⌖</span><div><small>LOCATION</small><b>Philippines</b></div></div></div>
+      <form id="contactForm" class="contact-form">
+        <label>Your name<input name="name" required placeholder="Full name"></label>
+        <label>Email address<input name="email" type="email" required placeholder="you@example.com"></label>
+        <label>How can we help?<select name="topic"><option>General inquiry</option><option>Programs and learning</option><option>Student support</option><option>Technical issue</option></select></label>
+        <label>Message<textarea name="message" required rows="4" placeholder="Write your message..."></textarea></label>
+        <button class="button primary" type="submit">Send message <span>↗</span></button><p class="form-feedback" id="contactFeedback" role="status"></p>
+      </form></div>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">AV</span><span>Accounting <b>Vault</b><small>LEARN · GROW · ACHIEVE</small></span></a><p>© <span id="year"></span> Accounting Vault. Built for curious minds.</p><a href="#home">BACK TO TOP ↑</a></footer>
+
+  <div class="modal" id="authModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div><section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+      <button class="modal-close" data-close aria-label="Close">×</button><div class="modal-brand">AV</div><div class="section-kicker">ACCOUNTING VAULT PORTAL</div>
+      <h2 id="authTitle">Welcome <em>back.</em></h2><p class="modal-intro">Sign in or create a student account to access the portal.</p>
+      <div class="auth-tabs"><button class="active" data-tab="login">Sign in</button><button data-tab="register">Register</button></div>
+      <form id="loginForm" class="auth-form"><label>Email<input name="email" type="email" required placeholder="student@example.com"></label><label>Password<input name="password" type="password" required minlength="6" placeholder="At least 6 characters"></label><button class="button primary full" type="submit">Sign in ↗</button><p class="form-feedback" id="loginFeedback" role="status"></p></form>
+      <form id="registerForm" class="auth-form" hidden><label>Full name<input name="name" required placeholder="Your full name"></label><label>Email<input name="email" type="email" required placeholder="you@example.com"></label><label>Password<input name="password" type="password" required minlength="6" placeholder="At least 6 characters"></label><button class="button primary full" type="submit">Create account ↗</button><p class="form-feedback" id="registerFeedback" role="status"></p></form>
+      <p class="demo-hint">Demo admin: <b>admin@accountingvault.edu</b> / <b>Admin123!</b></p>
+    </section>
+  </div>
+
+  <section class="dashboard" id="dashboard" hidden>
+    <div class="dashboard-top"><a class="brand" href="#home"><span class="brand-mark">AV</span><span>Accounting <b>Vault</b><small>ADMIN PORTAL</small></span></a><button class="button secondary" id="logoutButton">Sign out</button></div>
+    <div class="dashboard-content"><div class="section-kicker">ADMINISTRATION / OVERVIEW</div><h1>Dashboard <em>overview.</em></h1><p>Manage community updates and review registered accounts.</p>
+      <div class="stats"><article><small>REGISTERED USERS</small><b id="userCount">0</b></article><article><small>ANNOUNCEMENTS</small><b id="announcementCount">0</b></article><article><small>MESSAGES THIS SESSION</small><b id="messageCount">0</b></article></div>
+      <div class="admin-grid"><section class="admin-panel"><h2>Publish an announcement</h2><form id="announcementForm"><label>Announcement title<input name="title" required placeholder="e.g. Enrollment reminder"></label><label>Category<input name="category" placeholder="CAMPUS UPDATE"></label><label>Details<textarea name="body" rows="4" required placeholder="Write an update..."></textarea></label><button class="button primary" type="submit">Publish update ↗</button><p class="form-feedback" id="announcementFeedback"></p></form></section>
+      <section class="admin-panel"><h2>Registered users</h2><div class="table-scroll"><table><thead><tr><th>NAME</th><th>EMAIL</th><th>ROLE</th></tr></thead><tbody id="usersTable"></tbody></table></div></section></div>
+      <section class="admin-panel admin-announcements"><h2>Manage announcements</h2><div id="adminAnnouncementList"></div></section>
+
+      <div class="admin-grid vault-admin-grid">
+        <section class="admin-panel"><h2>Pending material submissions</h2><p class="admin-help">Only administrators can see this review queue. Check each link and its sharing/copyright status before approving.</p><div id="pendingSubmissions"></div></section>
+        <section class="admin-panel"><h2>Published study materials</h2><div id="publishedMaterialsAdmin"></div></section>
+      </div>
+      <section class="admin-panel customization-panel">
+        <div class="admin-panel-heading"><div><h2>Customize your website</h2><p class="admin-help">Changes apply to this browser demo. A production site should save these settings in a protected database.</p></div><span class="customize-mark">✳</span></div>
+        <form id="customizationForm" class="customization-grid">
+          <label>Website name<input name="siteName" placeholder="Accounting Vault"></label>
+          <label>Tagline<input name="tagline" placeholder="LEARN · GROW · ACHIEVE"></label>
+          <label>Hero heading<input name="heroHeading" placeholder="Build knowledge. Balance your future."></label>
+          <label>Hero description<textarea name="heroDescription" rows="3" placeholder="Welcome message..."></textarea></label>
+          <label>Primary color<input name="primaryColor" type="color" value="#9E7BB5"></label>
+          <label>Accent color<input name="accentColor" type="color" value="#d9edb9"></label>
+          <label>Page background<input name="backgroundColor" type="color" value="#f7f8f4"></label>
+          <label>Text color<input name="textColor" type="color" value="#260656"></label>
+          <label class="wide-field">Subjects (separate with commas)<input name="subjects" placeholder="Accounting, Economics, Business Management"></label>
+          <label class="wide-field">Google Drive submission folder URL<input name="submissionFolder" type="url" placeholder="https://drive.google.com/drive/folders/..."></label>
+          <label class="wide-field">Google Drive published library folder URL<input name="libraryFolder" type="url" placeholder="https://drive.google.com/drive/folders/..."></label>
+          <div class="wide-field customization-actions"><button class="button primary" type="submit">Save customization ↗</button><button class="button secondary" type="button" id="resetCustomization">Reset defaults</button><p class="form-feedback" id="customizationFeedback"></p></div>
+        </form>
+      </section>
+
+      <p class="security-note">Demo notice: this dashboard uses local browser storage. Do not use real student data or deploy this authentication system publicly.</p>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
